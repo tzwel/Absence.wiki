@@ -3,7 +3,7 @@ To make your life easier and free you of the task of remembering Gelbooru's sear
 To filter through content rating in the input labeled _tags_ type: \
 r:**x**
 
-where x is one of the following:
+where **x** is one of the following:
 
 - **s** - returns only **SAFE** results
 - **q** - returns only **QUESTIONABLE** results
