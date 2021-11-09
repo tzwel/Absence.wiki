@@ -1,5 +1,3 @@
-# Search query shortlands
-
 To make your life easier and free you of the task of remembering Gelbooru's search syntax, Absence introduces its own shortened filters.
 
 In the _tags_ input type: \
