@@ -1,6 +1,6 @@
 To make your life easier and free you of the task of remembering Gelbooru's search syntax, Absence introduces its own shortened filters.
 
-In the _tags_ input type: \
+To filter through content rating in the input called _tags_ type: \
 r:**x**
 
 where x is one of the following:
