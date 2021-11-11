@@ -1,4 +1,4 @@
-To make your life easier and free you of the task of remembering Gelbooru's search syntax, Absence introduces its own shortened filters.
+To make your life easier save you of the hassle of remembering Gelbooru's search syntax, Absence introduces its own shortened filters.
 
 ## Rating
 To filter through content rating in the input labeled _tags_ type: \
