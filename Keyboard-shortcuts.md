@@ -4,6 +4,6 @@
 
 <kbd> ← </kbd> <kbd> → </kbd> - previous/next image/page
 
-<kbd>Enter</kbd> - search
+<kbd>Enter</kbd> - search/download currently displayed image
 
 <kbd>~</kbd> - minimize the client
