@@ -18,6 +18,6 @@ s:**x**
 
 where **x** is the fixed amount of score you want to filter, or a threshold.
 
-For example - `s:1` will only let posts with a score of **1** through, `s:>3` score above 3 and so on
+For example - `s:1` will only let posts with a score of **1** through, `s:>3` score above **3** and so on
 
-*Score is refered to as "likes" in the client
+_*Score is refered to as "likes" in the client_
