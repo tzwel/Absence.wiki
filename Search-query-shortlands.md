@@ -13,7 +13,8 @@ where **x** is one of the following:
 For example - `r:x` will only let **EXPLICIT** content through, `r:q` is questionable and so on
 
 ## Score
-To filter through content rating in the input labeled _tags_ type: 
+To filter through content rating in the input labeled _tags_ type: \
+s:**x**
 
 where **x** is the fixed amount of score you want to filter, or a threshold.
 
