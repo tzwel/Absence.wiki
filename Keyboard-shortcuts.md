@@ -6,4 +6,6 @@
 
 <kbd>Enter</kbd> - search/download currently displayed image
 
+<kbd>ctrl</kbd> + <kbd>lmb</kbd> - quick select an image
+
 <kbd>~</kbd> - minimize the client
