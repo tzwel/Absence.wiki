@@ -1,3 +1,5 @@
+**Warning**: this section is *a little bit* outdated. Things still work as intended, but Gelbooru changed the rating names
+
 To make your life easier save you of the hassle of remembering Gelbooru's search syntax, Absence introduces its own shortened filters.
 
 ## Rating
